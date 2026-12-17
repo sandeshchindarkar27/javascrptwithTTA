@@ -1,0 +1,3 @@
+scenario,username,password
+valid,replace_with_valid_hrms_username,replace_with_valid_hrms_password
+invalid,invalid_user,Invalid@123
